@@ -12,5 +12,5 @@ int main() {
   }
   
   printf ("%lld\n", (long long)tien);
-  return 0
+  return 0;
 }
