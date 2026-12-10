@@ -2,7 +2,7 @@
 
 int main() {
   int K;
-    long long tong_tien =0;
+  long long tong_tien =0;
     scanf("%d" , &K) ;
  if (K <= 50){
     tong_tien =  K * 1678;
@@ -17,6 +17,6 @@ int main() {
   } else {
     tong_tien =50 * 1678 + 50 * 1734 + 100 * 2014 + 100 * 2536 + 100 * 2834 +  (K - 400) * 2927;
   } 
-    printf ( "%lld \n ", tong_tien );
+  printf ( "%lld\n ", tong_tien );
   return 0;
 }
