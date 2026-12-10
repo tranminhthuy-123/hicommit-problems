@@ -10,6 +10,7 @@ int main() {
   } else {
     tien = 15000.0 +4.0 * 13000.0 +(d -5.0) *11000.0;
   }
+  
   printf ("%lld\n", (long long)tien);
   return 0
 }
