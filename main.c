@@ -16,6 +16,7 @@ int main() {
     tong_tien =50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 100LL * 2536 + 2834LL * (K - 300);
   } else {
     tong_tien =50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 100LL * 2536 + 100LL * 2834 + 2927LL * (K - 400);
-  }
+  } 
+    printf ( "%lld \n ", tong_tien )
   return 0;
 }
