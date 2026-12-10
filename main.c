@@ -11,7 +11,7 @@ int main() {
     printf ("NORNAL\n");
   }
   else if (BMI < 30){
-    printf ("OVERWEIGHT\n");
+    printf ("OVERWEIGHT\n");}
   else {
     printf("OBESE\n");
   }
