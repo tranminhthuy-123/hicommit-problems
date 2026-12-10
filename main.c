@@ -1,10 +1,10 @@
 #include <stdio.h>
 
 int main() {
-  int k;
-  if (scanf("%d" , &k) !=1) return 0;
+  int K;
+  if (scanf("%d" , & K) !=1) return 0;
   long long tong_tien =0;
-  if (k <= 50){
+  if (K <= 50){
     tong_tien = 1678LL * K;
   } else if (K <= 100){
     tong_tien =50LL * 1678 + 1734LL * (K -50);
@@ -17,6 +17,6 @@ int main() {
   } else {
     tong_tien =50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 100LL * 2536 + 100LL * 2834 + 2927LL * (K - 400);
   } 
-    printf ( "%lld \n ", tong_tien )
+    printf ( "%lld \n ", tong_tien );
   return 0;
 }
