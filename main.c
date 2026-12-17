@@ -5,7 +5,7 @@ int main() {
   scanf ("%d", &n);
   do {
     dem++;
-    n = n/10 :
+    n = n/10 ;
   }while (n> 0);
    printf ("%d", dem);
   return 0;
