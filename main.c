@@ -1,11 +1,11 @@
 #include <stdio.h>
 
 int main() {
-   long long  n,i ,s =0;
-  scanf ("%lld", &n);
+   int  n,i ,s =0;
+  scanf ("%d", &n);
   for (i = 1; i<= n; i++){
-    s =s + 1;
+    s =s + i;
   }
-   printf ("%lld", s);
+   printf ("%d", s);
   return 0;
 }
