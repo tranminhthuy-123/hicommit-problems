@@ -6,7 +6,7 @@ int main() {
   scanf("%lf %lf %d",&gpa,&min,&abs);
   // dieu kien chan uu tien kiem tra truoc
   if (abs > 3){
-    printf ("FAIL_ATTENDACE\n");
+    printf ("FAIL_ATTENDANCE\n");
   }else if (min < 4.0){
     printf ("FAIL_SUBJECT\n");}
   // neu vuot dieu kien chan thi phan loai
