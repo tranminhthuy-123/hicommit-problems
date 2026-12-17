@@ -8,9 +8,17 @@ int main() {
   if (abs > 3){
     printf ("FAIL_ATTENDACE\n");
   }else if (min < 4.0){
-    printf ("FAIL_SUBJECT");}
+    printf ("FAIL_SUBJECT\n");}
   // neu vuot dieu kien chan thi phan loai
-  
+  if (gpa >= 8.0 && MIN >=7.0){
+    printf (EXCELLENT);
+  } else if (gpa >= 6.5 && min >= 5.0 ){
+    printf ("GOOD\n");
+  }else if ( gpa >= 5.0 && min >=4.0 ){
+    printf ("PASS\n");
+  }else {
+    printf ("FAIL\n");
+  }
   
   return 0;
 }
