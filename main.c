@@ -12,6 +12,11 @@ int main() {
      } else {
        maxDay =28;
      }
+  } else if (m==4 || m==6 || m ==9 ||m ==11){
+    maxDay =30;
+  }else {
+    maxDay =31;
+  }
     if (d <= maxDay){
       printf ("VALID");
     } else {
